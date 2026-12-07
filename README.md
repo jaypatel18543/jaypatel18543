@@ -1,38 +1,42 @@
-# Full Stack Developer | Web, AI & Software Development
+# Full Stack Developer
 
-I build web applications, business software, e-commerce experiences and AI-powered prototypes. My interests include backend development, database-driven workflows and practical user interfaces.
+Web applications • Business software • E-commerce • AI integrations
 
-## Featured web projects
+I build database-driven applications, customer-facing websites and AI-powered software. My focus is on practical business workflows, backend development and user-focused interfaces.
 
-| Project | Overview | Website |
+## Featured website & software projects
+
+| Project | Focus | Live project |
 | --- | --- | --- |
-| The Usual | Shopify e-commerce website | [Visit store](https://theusual-store.myshopify.com/) |
-| Document Management System | Business software demonstration; PHP/MySQL project focused on document organization and role-based workflows | [View demo](https://twin-lightgray-dogfish-31.hostingersite.com/) |
-| AirSarv | Website development project | [Visit website](https://www.airsarv.com/) |
+| [Document Management System](https://github.com/jaypatel18543/Document-Management-System) | PHP/MySQL business software demo; document organization and role-based workflows | [Demo](https://twin-lightgray-dogfish-31.hostingersite.com/) |
+| [The Usual](https://github.com/jaypatel18543/The-Usual-E-commerce-Website) | Shopify e-commerce website development | [Store](https://theusual-store.myshopify.com/) |
+| [AirSarv](https://github.com/jaypatel18543/Air-Cool-Solutions) | Business website development | [Website](https://www.airsarv.com/) |
 
-These are portfolio links to projects I developed. Their source code is not included in this profile repository.
+The three linked repositories are portfolio case studies. Original application and website source code is not included in those repositories.
 
-## Selected GitHub projects
+## Selected software projects
 
-| Project | Focus | Stack |
+| Project | Focus | Technology |
 | --- | --- | --- |
-| [PharmaConnect CRM](https://github.com/jaypatel18543/hcp-crm-ai) | AI-assisted healthcare professional interaction management | Python, FastAPI, React, LangGraph |
-| [Support CRM](https://github.com/jaypatel18543/support-crm) | Customer support ticketing and workflow management | FastAPI, SQLite, JavaScript |
+| [PharmaConnect CRM](https://github.com/jaypatel18543/hcp-crm-ai) | AI-assisted HCP interaction management | Python, FastAPI, React, LangGraph |
+| [Support CRM](https://github.com/jaypatel18543/support-crm) | Customer support ticket management | FastAPI, SQLite, JavaScript |
 | [Sprouty](https://github.com/jaypatel18543/sprouty) | AI-powered content repurposing | JavaScript, Groq, serverless functions |
 | [Food Delivery App](https://github.com/jaypatel18543/FoodDeliveryApp-Android) | Academic Android application | Java, XML, Firebase |
-| [Netflix Login UI](https://github.com/jaypatel18543/Netflix-Login-UI) | Educational Android interface recreation | Java, XML |
 
 ## Technical skills
 
-- **Languages:** PHP, Python, JavaScript, Java, HTML, CSS, C
-- **Web and backend:** Shopify, FastAPI, React, REST APIs
-- **Data and AI:** MySQL, SQLite, Firebase, LangGraph, generative AI integrations
-- **Tools:** Git, GitHub, Android Studio, Docker
+| Area | Technologies |
+| --- | --- |
+| Languages | PHP, Python, JavaScript, Java, HTML, CSS |
+| Frontend & backend | React, FastAPI, REST APIs, Shopify |
+| Databases | MySQL, SQLite, Firebase |
+| AI | LangGraph, generative AI integrations |
+| Developer tools | Git, GitHub, Docker, Android Studio |
 
-## Education and development
+## Education & interests
 
-M.Sc. Computer Science studies, with an interest in software engineering, machine learning and cybersecurity.
+M.Sc. Computer Science studies. Interested in full-stack engineering, applied artificial intelligence, cybersecurity and business process automation.
 
-## Connect
+## Explore
 
-Explore my [GitHub repositories](https://github.com/jaypatel18543?tab=repositories) for project documentation, source code and ongoing experiments.
+See my [repositories](https://github.com/jaypatel18543?tab=repositories) for project documentation and source code.
